@@ -1,0 +1,1 @@
+B2B developed by Magento 2 Community
